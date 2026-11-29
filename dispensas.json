@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T15:48:54.717885-03:00",
+  "gerado_em": "2026-11-29T16:06:59.904483-03:00",
   "fonte": "API pública oficial do PNCP (https://pncp.gov.br/api/consulta/v1)",
   "modalidade_filtrada": "Dispensa de Licitação (código 8)",
   "uf_consultada": "SP",
@@ -10,8 +10,8 @@
     "papelaria": "Papelaria e escritório",
     "limpeza": "Material de limpeza"
   },
-  "total_cidades": 153,
-  "total_oportunidades": 606,
+  "total_cidades": 154,
+  "total_oportunidades": 609,
   "oportunidades": [
     {
       "numero_controle_pncp": "45731650000145-1-000208/2026",
@@ -6771,6 +6771,40 @@
       "categorias": []
     },
     {
+      "numero_controle_pncp": "50804079000181-1-000038/2026",
+      "cidade": "São Roque",
+      "uf": "SP",
+      "codigo_ibge": "3550605",
+      "orgao": "CAMARA MUNICIPAL DA ESTANCIA TURISTICA DE SAO ROQUE",
+      "unidade": "CAMARA MUNIC EST.TURIST SAO ROQUE",
+      "objeto": "Contratação de empresa especializada para regularização dos sistemas de acionamento de bomba de incêndio e alarme sonoro e luminoso de emergência",
+      "valor_estimado": 27441.58,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
+      "data_abertura_proposta": "2026-11-30T08:00:00",
+      "data_encerramento_proposta": "2026-12-02T17:30:00",
+      "link": "https://pncp.gov.br/app/editais/50804079000181/2026/38",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
+      "numero_controle_pncp": "50804079000181-1-000040/2026",
+      "cidade": "São Roque",
+      "uf": "SP",
+      "codigo_ibge": "3550605",
+      "orgao": "CAMARA MUNICIPAL DA ESTANCIA TURISTICA DE SAO ROQUE",
+      "unidade": "CAMARA MUNIC EST.TURIST SAO ROQUE",
+      "objeto": "Manutenção de reservatório metálico de água, tipo taça de coluna seca, com capacidade de 30.000L",
+      "valor_estimado": 25860.57,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, I",
+      "data_abertura_proposta": "2026-11-30T08:00:00",
+      "data_encerramento_proposta": "2026-12-02T17:30:00",
+      "link": "https://pncp.gov.br/app/editais/50804079000181/2026/40",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
       "numero_controle_pncp": "45743580000145-1-000139/2026",
       "cidade": "Atibaia",
       "uf": "SP",
@@ -10238,6 +10272,23 @@
       "data_abertura_proposta": "2026-12-10T08:00:00",
       "data_encerramento_proposta": "2026-12-15T08:00:00",
       "link": "https://pncp.gov.br/app/editais/45685120000108/2026/135",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
+      "numero_controle_pncp": "64037815000128-1-000413/2026",
+      "cidade": "Cajati",
+      "uf": "SP",
+      "codigo_ibge": "3509254",
+      "orgao": "MUNICIPIO DE CAJATI",
+      "unidade": "GABINETE DO PREFEITO",
+      "objeto": "CHAMAMENTO PÚBLICO PARA CREDENCIAMENTO referente a Cessão de uso de espaço público na Praça de Alimentação na festividade do Natal Encantado 2026 que será realizada nos dias 18 e 19 de dezembro de 2026 no centro de eventos Talvani Bernardo, no bairro Bico do Pato, Cajati/SP, conforme Termo de Referência",
+      "valor_estimado": 7200.0,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.628/2023, Art. 4º",
+      "data_abertura_proposta": "2026-11-30T08:00:00",
+      "data_encerramento_proposta": "2026-12-15T09:00:00",
+      "link": "https://pncp.gov.br/app/editais/64037815000128/2026/413",
       "possivel_obra_ou_servico_especializado": false,
       "categorias": []
     },
