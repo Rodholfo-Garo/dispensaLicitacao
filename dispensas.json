@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T16:15:11.234860-03:00",
+  "gerado_em": "2026-12-06T16:14:58.587262-03:00",
   "fonte": "API pública oficial do PNCP (https://pncp.gov.br/api/consulta/v1)",
   "modalidade_filtrada": "Dispensa de Licitação (código 8)",
   "uf_consultada": "SP",
@@ -11,7 +11,7 @@
     "limpeza": "Material de limpeza"
   },
   "total_cidades": 152,
-  "total_oportunidades": 549,
+  "total_oportunidades": 551,
   "oportunidades": [
     {
       "numero_controle_pncp": "44951515000142-1-000182/2026",
@@ -6160,6 +6160,40 @@
       "data_abertura_proposta": "2026-12-02T08:00:00",
       "data_encerramento_proposta": "2026-12-09T23:59:00",
       "link": "https://pncp.gov.br/app/editais/01598123000139/2026/18",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
+      "numero_controle_pncp": "01598123000139-1-000019/2026",
+      "cidade": "Registro",
+      "uf": "SP",
+      "codigo_ibge": "3542602",
+      "orgao": "CAMARA MUNICIPAL DE REGISTRO",
+      "unidade": "CÂMARA MUNICIPAL DE REGISTRO",
+      "objeto": "A solução compreende o licenciamento de software de controle de ponto 100% em nuvem (Software as a Service - SaaS) com capacidade para até 80 (oitenta) servidores ativos, o fornecimento de 2 (dois) equipamentos de identificação biométrica facial em regime de comodato (novos e de primeiro uso), além da prestação de serviços de implantação, parametrização e assistência técnica presencial (in loco).",
+      "valor_estimado": 16765.8,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
+      "data_abertura_proposta": "2026-11-26T08:00:00",
+      "data_encerramento_proposta": "2026-12-09T23:59:00",
+      "link": "https://pncp.gov.br/app/editais/01598123000139/2026/19",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
+      "numero_controle_pncp": "01598123000139-1-000020/2026",
+      "cidade": "Registro",
+      "uf": "SP",
+      "codigo_ibge": "3542602",
+      "orgao": "CAMARA MUNICIPAL DE REGISTRO",
+      "unidade": "CÂMARA MUNICIPAL DE REGISTRO",
+      "objeto": "Aquisição de 03 (três) televisores Smart TV para a Câmara Municipal de Registro/SP, em conformidade com as especificações técnicas, quantitativos e condições constantes no Termo de Referência.",
+      "valor_estimado": 23000.0,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
+      "data_abertura_proposta": "2026-12-02T08:00:00",
+      "data_encerramento_proposta": "2026-12-09T23:59:00",
+      "link": "https://pncp.gov.br/app/editais/01598123000139/2026/20",
       "possivel_obra_ou_servico_especializado": false,
       "categorias": []
     },
