@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T01:04:44.100678-03:00",
+  "gerado_em": "2026-12-12T23:42:07.427375-03:00",
   "fonte": "API pública oficial do PNCP (https://pncp.gov.br/api/consulta/v1)",
   "modalidade_filtrada": "Dispensa de Licitação (código 8)",
   "uf_consultada": "SP",
@@ -11,25 +11,8 @@
     "limpeza": "Material de limpeza"
   },
   "total_cidades": 140,
-  "total_oportunidades": 456,
+  "total_oportunidades": 455,
   "oportunidades": [
-    {
-      "numero_controle_pncp": "46643474000152-1-000109/2026",
-      "cidade": "Paraibuna",
-      "uf": "SP",
-      "codigo_ibge": "3535606",
-      "orgao": "MUNICIPIO DE PARAIBUNA",
-      "unidade": "PREFEITURA MUNICIPAL DE PARAIBUNA - SP",
-      "objeto": "AQUISIÇÃO DE ÓLEO LUBRIFICANTE 2 TEMPOS (2T) PARA UTILIZAÇÃO NAS ROÇADEIRAS PERTENCENTES À PREFEITURA DA ESTÂNCIA TURÍSTICA DE PARAIBUNA",
-      "valor_estimado": 4192.0,
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
-      "data_abertura_proposta": "2026-12-04T08:00:00",
-      "data_encerramento_proposta": "2026-12-12T08:30:00",
-      "link": "https://pncp.gov.br/app/editais/46643474000152/2026/109",
-      "possivel_obra_ou_servico_especializado": false,
-      "categorias": []
-    },
     {
       "numero_controle_pncp": "05591313000185-1-000019/2026",
       "cidade": "Ourinhos",
