@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T23:42:07.427375-03:00",
+  "gerado_em": "2026-12-13T23:24:57.884138-03:00",
   "fonte": "API pública oficial do PNCP (https://pncp.gov.br/api/consulta/v1)",
   "modalidade_filtrada": "Dispensa de Licitação (código 8)",
   "uf_consultada": "SP",
@@ -11,7 +11,7 @@
     "limpeza": "Material de limpeza"
   },
   "total_cidades": 140,
-  "total_oportunidades": 455,
+  "total_oportunidades": 456,
   "oportunidades": [
     {
       "numero_controle_pncp": "05591313000185-1-000019/2026",
@@ -6811,6 +6811,23 @@
       "data_abertura_proposta": "2026-12-14T08:00:00",
       "data_encerramento_proposta": "2026-12-17T08:00:00",
       "link": "https://pncp.gov.br/app/editais/08755269000190/2026/41",
+      "possivel_obra_ou_servico_especializado": false,
+      "categorias": []
+    },
+    {
+      "numero_controle_pncp": "10882594000165-1-000822/2026",
+      "cidade": "Presidente Epitácio",
+      "uf": "SP",
+      "codigo_ibge": "3541307",
+      "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SAO PAULO",
+      "unidade": "INST.FED.DE SP/CAMPUS PRESIDENTE EPITÁCIO",
+      "objeto": "Aquisição de materiais para práticas pedagógicas, livros de literatura infantil, materiais e equipamentos esportivos, materiais e equipamentos de laboratório, equipamentos de impressão e de apoio operacional para o IFSP – Câmpus Presidente Epitáci",
+      "valor_estimado": 61399.87,
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
+      "data_abertura_proposta": "2026-12-14T08:00:00",
+      "data_encerramento_proposta": "2026-12-17T08:00:00",
+      "link": "https://pncp.gov.br/app/editais/10882594000165/2026/822",
       "possivel_obra_ou_servico_especializado": false,
       "categorias": []
     },
