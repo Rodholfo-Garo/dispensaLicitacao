@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T14:37:45.874578-03:00",
+  "gerado_em": "2026-12-25T14:36:04.444430-03:00",
   "fonte": "API pública oficial do PNCP (https://pncp.gov.br/api/consulta/v1)",
   "modalidade_filtrada": "Dispensa de Licitação (código 8)",
   "uf_consultada": "SP",
@@ -10,62 +10,9 @@
     "papelaria": "Papelaria e escritório",
     "limpeza": "Material de limpeza"
   },
-  "total_cidades": 69,
-  "total_oportunidades": 167,
+  "total_cidades": 68,
+  "total_oportunidades": 164,
   "oportunidades": [
-    {
-      "numero_controle_pncp": "45290418000119-1-000111/2026",
-      "cidade": "Joanópolis",
-      "uf": "SP",
-      "codigo_ibge": "3525508",
-      "orgao": "MUNICIPIO DE  JOANOPOLIS",
-      "unidade": "AGRICULT, ABASTEC. E MEIO AMBIENTE",
-      "objeto": "Contratação de empresa especializada (laboratório oficial ou credenciado na norma ABNT NBR\r\nISO/IEC 17025) para a realização de análises laboratoriais físico-químicas e microbiológicas em\r\nalimentos de origem animal e água (Lote Único), em apoio ao Serviço de Inspeção Sanitária de\r\nProdutos de Origem Animal, no âmbito do Serviço de Inspeção Municipal (S.I.M.), vinculado à\r\nSecretaria Municipal de Agricultura, Abastecimento e Meio Ambiente (SAAMA) da Estância Turística\r\nde Joanópolis/SP, conforme quantitativos abaixo e especificações técnicas detalhadas no Termo de\r\nReferência (Anexo I): ",
-      "valor_estimado": 10783.28,
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
-      "data_abertura_proposta": "2026-12-19T00:00:00",
-      "data_encerramento_proposta": "2026-12-24T23:59:00",
-      "link": "https://pncp.gov.br/app/editais/45290418000119/2026/111",
-      "possivel_obra_ou_servico_especializado": false,
-      "categorias": []
-    },
-    {
-      "numero_controle_pncp": "51612968000100-1-000045/2026",
-      "cidade": "Aparecida",
-      "uf": "SP",
-      "codigo_ibge": "3502507",
-      "orgao": "APARECIDA CAMARA MUNICIPAL",
-      "unidade": "GERAL",
-      "objeto": "CONTRATAÇAÕ DE EMPRESA PARA A INSTALAÇÃO DE AR-CONDICIONADO 12.000BTU E 18.000 BTU NOVOS, NA CÂMARA MUNICIPAL DE APARECIDA",
-      "valor_estimado": 10737.93,
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, I",
-      "data_abertura_proposta": "2026-12-22T09:00:00",
-      "data_encerramento_proposta": "2026-12-24T23:59:59",
-      "link": "https://pncp.gov.br/app/editais/51612968000100/2026/45",
-      "possivel_obra_ou_servico_especializado": false,
-      "categorias": []
-    },
-    {
-      "numero_controle_pncp": "46603395000118-1-000073/2026",
-      "cidade": "São Francisco",
-      "uf": "SP",
-      "codigo_ibge": "3549003",
-      "orgao": "MUNICIPIO DE SAO FRANCISCO",
-      "unidade": "PREFEITURA MUNICIPAL DE SAO FRANCISCO",
-      "objeto": "Aquisição de materiais permanentes, compreendendo cadeiras de escritório, computadores e impressoras, destinados às Unidades Básicas de Saúde do Município de São Francisco/SP, visando à melhoria da infraestrutura física, administrativa e operacional dos serviços de saúde, com recursos provenientes de transferência federal, conforme disponibilidade orçamentária.",
-      "valor_estimado": 0.0,
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II",
-      "data_abertura_proposta": "2026-12-14T08:00:00",
-      "data_encerramento_proposta": "2026-12-25T08:45:00",
-      "link": "https://pncp.gov.br/app/editais/46603395000118/2026/73",
-      "possivel_obra_ou_servico_especializado": false,
-      "categorias": [
-        "eletronicos"
-      ]
-    },
     {
       "numero_controle_pncp": "07104377000130-1-000100/2026",
       "cidade": "Brotas",
